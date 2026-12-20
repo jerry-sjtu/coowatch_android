@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude auth tokens and encrypted preferences from cloud backup -->
+    <exclude domain="sharedpref" path="coowatch_secure_auth.xml" />
+    <exclude domain="sharedpref" path="coowatch_auth_fallback.xml" />
+</full-backup-content>

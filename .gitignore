@@ -1,0 +1,35 @@
+# Gradle & build outputs
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+output.json
+
+# Generated APKs / AABs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pepk
+keystore.properties
+google-services.json
+service-account*.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Kotlin / Java
+*.class
+hs_err_pid*
+replay_pid*

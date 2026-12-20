@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coowatch</string>
+    <string name="app_tagline">Wear OS 6 Watch Face Studio &amp; Push</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_ai_studio">AI Studio</string>
+    <string name="nav_account">Account</string>
+    <string name="slot_limit_notice">Wear OS allows 1 pushed watch face slot. Save favorites here to switch and overwrite anytime.</string>
+    <string name="watch_connected">Watch Connected</string>
+    <string name="watch_disconnected">No Watch Connected</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="sign_in_demo">Continue with Demo Account</string>
+    <string name="restore_purchases">Restore Purchases</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="push_to_watch">Push to Watch</string>
+    <string name="overwrite_active_slot">Overwrite Active Slot</string>
+    <string name="save_to_favorites">Save to Favorites</string>
+    <string name="remove_from_favorites">Remove</string>
+</resources>

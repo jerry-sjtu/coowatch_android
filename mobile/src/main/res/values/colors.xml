@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coowatch_bg_dark">#0D1117</color>
+    <color name="coowatch_surface_dark">#161B22</color>
+    <color name="coowatch_accent">#2F81F7</color>
+    <color name="coowatch_accent_teal">#2EA0A0</color>
+    <color name="coowatch_gold">#D29922</color>
+    <color name="coowatch_on_dark">#F0F6FC</color>
+</resources>
